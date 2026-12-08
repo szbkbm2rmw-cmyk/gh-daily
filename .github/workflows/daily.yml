@@ -18,7 +18,7 @@ jobs:
           node-version: 22
       - name: fetch + render
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # Actions 自带的，不用手工建 secret
         run: node run.mjs
       - name: commit
         run: |
