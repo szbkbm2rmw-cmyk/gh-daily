@@ -1,0 +1,18 @@
+{
+  "createdAfterDays": 30,
+  "minStars": 120,
+  "maxDaysSincePush": 90,
+  "perPage": 30,
+  "queries": [
+    "created:>{created} stars:>2000",
+    "created:>{created} stars:>600",
+    "created:>{created} stars:>150 language:zh",
+    "topic:ai created:>{created} stars:>40",
+    "topic:agent created:>{created} stars:>40",
+    "topic:llm created:>{created} stars:>40",
+    "topic:game created:>{created} stars:>30",
+    "topic:cli created:>{created} stars:>30"
+  ],
+  "seenLimit": 20000,
+  "maxItems": 30
+}

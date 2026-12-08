@@ -1,0 +1,12 @@
+{
+  "name": "gh-daily-intel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node run.mjs",
+    "fetch": "node src/fetch.mjs",
+    "render": "node src/render.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
