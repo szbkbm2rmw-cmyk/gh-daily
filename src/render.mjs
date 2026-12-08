@@ -51,7 +51,8 @@ const esc = (s) => String(s || "").replace(/\|/g, "\\|").replace(/\n/g, " ").sli
 const zhHit = items.filter((it) => zh[it.full_name]).length;
 
 let md = `# GitHub 新项目日报 · ${payload.date}\n\n`;
-md += `> 扫了 ${payload.scanned} 个仓库，命中 ${payload.kept} 个，其中新增 **${payload.fresh} 个**（历史已见 ${payload.deduped} 个跳过）。\n`;
+const total = payload.total || payload.items.length;
+md += `> 扫了 ${payload.scanned} 个仓库，命中 ${payload.kept} 个；今天累计 **${total} 个新项目**（本轮新抓 ${payload.fresh}，历史已见 ${payload.deduped} 跳过）。\n`;
 md += `> 本期取星数前 ${items.length} 个；中文说明覆盖 ${zhHit}/${items.length}（没有中文的显示英文原描述）。\n`;
 md += `> 生成时间 ${new Date().toISOString()} · 数据源 GitHub Search API\n\n`;
 

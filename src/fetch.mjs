@@ -77,10 +77,15 @@ for (const it of kept) {
 
 fresh.sort((a, b) => b.stars - a.stars);
 
+// 当天累加：同一天多次跑（手动/重试/定时）要并集，不能把早上的覆盖掉
 const itemsPath = path.join(DATA, `items-${TODAY}.json`);
+const prev = fs.existsSync(itemsPath) ? JSON.parse(fs.readFileSync(itemsPath, "utf8")) : { items: [] };
+const byName = new Map((prev.items || []).map((i) => [i.full_name, i]));
+for (const it of fresh) byName.set(it.full_name, it);
+const merged = [...byName.values()].sort((a, b) => b.stars - a.stars);
 fs.writeFileSync(itemsPath, JSON.stringify({
   date: TODAY, queries: QUERIES, scanned: map.size, kept: kept.length,
-  fresh: fresh.length, deduped: old.length, items: fresh,
+  fresh: fresh.length, total: merged.length, deduped: old.length, items: merged,
 }, null, 1), "utf8");
 
 for (const it of fresh) seen.ids[it.full_name] = TODAY;

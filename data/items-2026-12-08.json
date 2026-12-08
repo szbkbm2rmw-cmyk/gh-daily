@@ -10,17 +10,18 @@
   "topic:game created:>2026-11-08 stars:>30",
   "topic:cli created:>2026-11-08 stars:>30"
  ],
- "scanned": 147,
- "kept": 108,
- "fresh": 108,
- "deduped": 0,
+ "scanned": 148,
+ "kept": 109,
+ "fresh": 0,
+ "total": 109,
+ "deduped": 109,
  "items": [
   {
    "full_name": "erkamyaman/rust-anything",
    "html_url": "https://github.com/erkamyaman/rust-anything",
    "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "stars": 14986,
-   "forks": 1273,
+   "stars": 14990,
+   "forks": 1274,
    "language": "Rust",
    "topics": [
     "agent-skills",
@@ -53,8 +54,8 @@
    "full_name": "wrong-nebula/sculta",
    "html_url": "https://github.com/wrong-nebula/sculta",
    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-   "stars": 12826,
-   "forks": 1030,
+   "stars": 12853,
+   "forks": 1032,
    "language": "Rust",
    "topics": [
     "3d",
@@ -75,12 +76,12 @@
    "full_name": "larpcity/larp",
    "html_url": "https://github.com/larpcity/larp",
    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-   "stars": 9472,
-   "forks": 1667,
+   "stars": 9504,
+   "forks": 1670,
    "language": "HLSL",
    "topics": [],
    "created_at": "2026-12-05T11:09:19Z",
-   "pushed_at": "2026-12-08T01:54:24Z",
+   "pushed_at": "2026-12-08T02:31:35Z",
    "license": "GPL-3.0",
    "archived": false
   },
@@ -101,7 +102,7 @@
    "full_name": "4lwayz/portwatch-vi",
    "html_url": "https://github.com/4lwayz/portwatch-vi",
    "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-   "stars": 8832,
+   "stars": 8834,
    "forks": 266,
    "language": "JavaScript",
    "topics": [],
@@ -127,8 +128,8 @@
    "full_name": "Hut-hzf/ung220z-tool",
    "html_url": "https://github.com/Hut-hzf/ung220z-tool",
    "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
-   "stars": 7559,
-   "forks": 1620,
+   "stars": 7561,
+   "forks": 1621,
    "language": "Python",
    "topics": [],
    "created_at": "2026-11-15T11:16:46Z",
@@ -174,12 +175,12 @@
    "full_name": "pithings/unkernel",
    "html_url": "https://github.com/pithings/unkernel",
    "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-   "stars": 6801,
+   "stars": 6803,
    "forks": 526,
    "language": "TypeScript",
    "topics": [],
    "created_at": "2026-11-12T22:06:00Z",
-   "pushed_at": "2026-12-08T02:01:49Z",
+   "pushed_at": "2026-12-08T02:18:00Z",
    "license": "GPL-2.0",
    "archived": false
   },
@@ -187,7 +188,7 @@
    "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
    "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-   "stars": 6605,
+   "stars": 6606,
    "forks": 561,
    "language": "C++",
    "topics": [],
@@ -200,7 +201,7 @@
    "full_name": "alesha-pro/llm.asm",
    "html_url": "https://github.com/alesha-pro/llm.asm",
    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-   "stars": 6584,
+   "stars": 6587,
    "forks": 971,
    "language": "Assembly",
    "topics": [
@@ -228,7 +229,7 @@
    "full_name": "simplexai-labs/linger",
    "html_url": "https://github.com/simplexai-labs/linger",
    "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-   "stars": 6358,
+   "stars": 6362,
    "forks": 566,
    "language": "TypeScript",
    "topics": [
@@ -248,7 +249,7 @@
     "voice-assistant"
    ],
    "created_at": "2026-11-10T03:50:38Z",
-   "pushed_at": "2026-12-07T18:25:35Z",
+   "pushed_at": "2026-12-08T02:32:56Z",
    "license": "NOASSERTION",
    "archived": false
   },
@@ -266,11 +267,32 @@
    "archived": false
   },
   {
+   "full_name": "microsoft/FreeHand",
+   "html_url": "https://github.com/microsoft/FreeHand",
+   "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+   "stars": 6075,
+   "forks": 424,
+   "language": "Python",
+   "topics": [
+    "agent-harness",
+    "agentopt",
+    "ai-agents",
+    "cli",
+    "coding-agent",
+    "llm-agents",
+    "terminal-agent"
+   ],
+   "created_at": "2026-11-17T09:07:41Z",
+   "pushed_at": "2026-12-07T20:13:06Z",
+   "license": "MIT",
+   "archived": false
+  },
+  {
    "full_name": "nexu-io/opengame",
    "html_url": "https://github.com/nexu-io/opengame",
    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-   "stars": 6058,
-   "forks": 925,
+   "stars": 6063,
+   "forks": 926,
    "language": "TypeScript",
    "topics": [
     "agent-skills",
@@ -295,29 +317,8 @@
     "wechat-minigame"
    ],
    "created_at": "2026-11-25T10:35:45Z",
-   "pushed_at": "2026-12-08T01:59:29Z",
+   "pushed_at": "2026-12-08T02:30:06Z",
    "license": "Apache-2.0",
-   "archived": false
-  },
-  {
-   "full_name": "microsoft/FreeHand",
-   "html_url": "https://github.com/microsoft/FreeHand",
-   "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-   "stars": 6043,
-   "forks": 422,
-   "language": "Python",
-   "topics": [
-    "agent-harness",
-    "agentopt",
-    "ai-agents",
-    "cli",
-    "coding-agent",
-    "llm-agents",
-    "terminal-agent"
-   ],
-   "created_at": "2026-11-17T09:07:41Z",
-   "pushed_at": "2026-12-07T20:13:06Z",
-   "license": "MIT",
    "archived": false
   },
   {
@@ -337,7 +338,7 @@
    "full_name": "deepseek-ai/chat-demo",
    "html_url": "https://github.com/deepseek-ai/chat-demo",
    "description": "Chat Demo",
-   "stars": 5691,
+   "stars": 5692,
    "forks": 1403,
    "language": "TypeScript",
    "topics": [],
@@ -350,8 +351,8 @@
    "full_name": "DeadInternetStudios/100x-engineer-skill",
    "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-   "stars": 5288,
-   "forks": 467,
+   "stars": 5289,
+   "forks": 468,
    "language": "JavaScript",
    "topics": [
     "agent-skills",
@@ -370,8 +371,8 @@
    "full_name": "WhiteBr1ck/agy-powertools",
    "html_url": "https://github.com/WhiteBr1ck/agy-powertools",
    "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-   "stars": 5219,
-   "forks": 271,
+   "stars": 5225,
+   "forks": 272,
    "language": "JavaScript",
    "topics": [
     "antigravity",
@@ -389,7 +390,7 @@
    "full_name": "mxhm11cr/WSM",
    "html_url": "https://github.com/mxhm11cr/WSM",
    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-   "stars": 5123,
+   "stars": 5137,
    "forks": 328,
    "language": "C++",
    "topics": [],
@@ -402,8 +403,8 @@
    "full_name": "ZiChuanLan/freebie-radar",
    "html_url": "https://github.com/ZiChuanLan/freebie-radar",
    "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
-   "stars": 5100,
-   "forks": 640,
+   "stars": 5105,
+   "forks": 641,
    "language": "TypeScript",
    "topics": [],
    "created_at": "2026-11-12T09:08:11Z",
@@ -449,7 +450,7 @@
    "full_name": "Reukix/Reloc",
    "html_url": "https://github.com/Reukix/Reloc",
    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-   "stars": 5062,
+   "stars": 5064,
    "forks": 1488,
    "language": "Swift",
    "topics": [],
@@ -490,7 +491,7 @@
    "full_name": "RMvdesi/obsidian-prism",
    "html_url": "https://github.com/RMvdesi/obsidian-prism",
    "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-   "stars": 4924,
+   "stars": 4928,
    "forks": 229,
    "language": "JavaScript",
    "topics": [
@@ -513,8 +514,8 @@
    "full_name": "INK-Q/agy-fast",
    "html_url": "https://github.com/INK-Q/agy-fast",
    "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "stars": 4640,
-   "forks": 231,
+   "stars": 4647,
+   "forks": 232,
    "language": "TypeScript",
    "topics": [
     "ai-agent",
@@ -581,8 +582,8 @@
    "full_name": "pierridotite/mobile-agent-testers",
    "html_url": "https://github.com/pierridotite/mobile-agent-testers",
    "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-   "stars": 3992,
-   "forks": 460,
+   "stars": 3995,
+   "forks": 462,
    "language": "Python",
    "topics": [
     "accessibility-testing",
@@ -615,7 +616,7 @@
    "full_name": "baidu/Unlimited-SVG",
    "html_url": "https://github.com/baidu/Unlimited-SVG",
    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-   "stars": 3872,
+   "stars": 3875,
    "forks": 292,
    "language": "Python",
    "topics": [],
@@ -628,7 +629,7 @@
    "full_name": "xikhar/papercraft",
    "html_url": "https://github.com/xikhar/papercraft",
    "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-   "stars": 3738,
+   "stars": 3741,
    "forks": 353,
    "language": "JavaScript",
    "topics": [],
@@ -641,7 +642,7 @@
    "full_name": "opensetlabs/openset-llm",
    "html_url": "https://github.com/opensetlabs/openset-llm",
    "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
-   "stars": 3564,
+   "stars": 3565,
    "forks": 406,
    "language": "Python",
    "topics": [
@@ -695,7 +696,7 @@
    "full_name": "beautifulrem/tdl-next",
    "html_url": "https://github.com/beautifulrem/tdl-next",
    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-   "stars": 2624,
+   "stars": 2623,
    "forks": 54,
    "language": "Rust",
    "topics": [
@@ -723,8 +724,8 @@
    "full_name": "HKUDS/Game-Anything",
    "html_url": "https://github.com/HKUDS/Game-Anything",
    "description": "Game-Anything: Play Games. Learn Anything",
-   "stars": 2489,
-   "forks": 241,
+   "stars": 2526,
+   "forks": 245,
    "language": "JavaScript",
    "topics": [
     "agentic-ai",
@@ -778,7 +779,7 @@
    "full_name": "agentes-chat/agentes-chat",
    "html_url": "https://github.com/agentes-chat/agentes-chat",
    "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
-   "stars": 2240,
+   "stars": 2241,
    "forks": 472,
    "language": "TypeScript",
    "topics": [
@@ -804,7 +805,7 @@
     "team-chat"
    ],
    "created_at": "2026-11-09T00:50:28Z",
-   "pushed_at": "2026-12-08T02:11:20Z",
+   "pushed_at": "2026-12-08T02:30:14Z",
    "license": "AGPL-3.0",
    "archived": false
   },
@@ -812,7 +813,7 @@
    "full_name": "Dodaios/ste80-humanizer",
    "html_url": "https://github.com/Dodaios/ste80-humanizer",
    "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-   "stars": 1364,
+   "stars": 1363,
    "forks": 95,
    "language": "Python",
    "topics": [
@@ -911,7 +912,7 @@
    "full_name": "erkamyaman/safe-anything",
    "html_url": "https://github.com/erkamyaman/safe-anything",
    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-   "stars": 1061,
+   "stars": 1062,
    "forks": 134,
    "language": "Rust",
    "topics": [
@@ -973,7 +974,7 @@
    "full_name": "weavon/weavon",
    "html_url": "https://github.com/weavon/weavon",
    "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
-   "stars": 888,
+   "stars": 889,
    "forks": 23,
    "language": "Rust",
    "topics": [
@@ -1007,7 +1008,7 @@
    "full_name": "Henglie/Evihcra",
    "html_url": "https://github.com/Henglie/Evihcra",
    "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
-   "stars": 810,
+   "stars": 811,
    "forks": 54,
    "language": "C++",
    "topics": [
@@ -1036,7 +1037,7 @@
    "full_name": "EL4CTEO/rust-blender-mcp",
    "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "description": "Blender MCP, in Rust. 20x faster tool calls.",
-   "stars": 769,
+   "stars": 772,
    "forks": 48,
    "language": "Rust",
    "topics": [
@@ -1065,7 +1066,7 @@
    "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "html_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
    "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-   "stars": 722,
+   "stars": 723,
    "forks": 133,
    "language": "Python",
    "topics": [
@@ -1226,7 +1227,7 @@
    "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
    "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-   "stars": 566,
+   "stars": 569,
    "forks": 46,
    "language": "Jupyter Notebook",
    "topics": [
@@ -1306,7 +1307,7 @@
    "full_name": "google-deepmind/robotics-antigravity-plugin",
    "html_url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
    "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-   "stars": 533,
+   "stars": 534,
    "forks": 50,
    "language": "Python",
    "topics": [
@@ -1325,7 +1326,7 @@
    "full_name": "bookleme/bookleme",
    "html_url": "https://github.com/bookleme/bookleme",
    "description": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
-   "stars": 494,
+   "stars": 495,
    "forks": 5,
    "language": "Python",
    "topics": [
@@ -1380,7 +1381,7 @@
     "rust"
    ],
    "created_at": "2026-11-28T03:22:29Z",
-   "pushed_at": "2026-12-08T02:06:55Z",
+   "pushed_at": "2026-12-08T02:29:40Z",
    "license": "MIT",
    "archived": false
   },
@@ -1412,7 +1413,7 @@
    "full_name": "liebridunin1973/meshmuse",
    "html_url": "https://github.com/liebridunin1973/meshmuse",
    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-   "stars": 442,
+   "stars": 453,
    "forks": 7,
    "language": "",
    "topics": [
@@ -1439,6 +1440,27 @@
    "created_at": "2026-12-07T01:16:07Z",
    "pushed_at": "2026-12-07T01:17:01Z",
    "license": "MIT",
+   "archived": false
+  },
+  {
+   "full_name": "aporiafox/AI-Xue",
+   "html_url": "https://github.com/aporiafox/AI-Xue",
+   "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+   "stars": 436,
+   "forks": 48,
+   "language": "Typst",
+   "topics": [
+    "ai",
+    "chinese",
+    "education",
+    "high-school",
+    "llm",
+    "textbook",
+    "typst"
+   ],
+   "created_at": "2026-12-04T04:57:01Z",
+   "pushed_at": "2026-12-04T07:40:23Z",
+   "license": "NOASSERTION",
    "archived": false
   },
   {
@@ -1473,7 +1495,7 @@
    "full_name": "Haruhi764/OmniCAD-Skill",
    "html_url": "https://github.com/Haruhi764/OmniCAD-Skill",
    "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
-   "stars": 431,
+   "stars": 432,
    "forks": 62,
    "language": "Python",
    "topics": [
@@ -1501,27 +1523,6 @@
    "created_at": "2026-11-19T13:54:57Z",
    "pushed_at": "2026-12-07T13:11:28Z",
    "license": "MIT",
-   "archived": false
-  },
-  {
-   "full_name": "aporiafox/AI-Xue",
-   "html_url": "https://github.com/aporiafox/AI-Xue",
-   "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-   "stars": 429,
-   "forks": 47,
-   "language": "Typst",
-   "topics": [
-    "ai",
-    "chinese",
-    "education",
-    "high-school",
-    "llm",
-    "textbook",
-    "typst"
-   ],
-   "created_at": "2026-12-04T04:57:01Z",
-   "pushed_at": "2026-12-04T07:40:23Z",
-   "license": "NOASSERTION",
    "archived": false
   },
   {
@@ -1558,7 +1559,7 @@
    "full_name": "genalyu/office-cursor",
    "html_url": "https://github.com/genalyu/office-cursor",
    "description": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
-   "stars": 410,
+   "stars": 411,
    "forks": 0,
    "language": "Swift",
    "topics": [
@@ -1635,7 +1636,7 @@
    "full_name": "yungSNAT/reformed-agent",
    "html_url": "https://github.com/yungSNAT/reformed-agent",
    "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
-   "stars": 361,
+   "stars": 362,
    "forks": 12,
    "language": "Rust",
    "topics": [
@@ -1650,7 +1651,7 @@
     "tui"
    ],
    "created_at": "2026-11-09T10:47:38Z",
-   "pushed_at": "2026-12-08T02:06:46Z",
+   "pushed_at": "2026-12-08T02:31:06Z",
    "license": "NOASSERTION",
    "archived": false
   },
@@ -1712,7 +1713,7 @@
    "full_name": "mrnote-ai/MRNote",
    "html_url": "https://github.com/mrnote-ai/MRNote",
    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
-   "stars": 315,
+   "stars": 316,
    "forks": 53,
    "language": "TypeScript",
    "topics": [
@@ -1746,7 +1747,7 @@
    "full_name": "d3xvn/pawn",
    "html_url": "https://github.com/d3xvn/pawn",
    "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-   "stars": 296,
+   "stars": 297,
    "forks": 30,
    "language": "Python",
    "topics": [
@@ -1784,29 +1785,10 @@
    "archived": false
   },
   {
-   "full_name": "TobyWang1996/animon",
-   "html_url": "https://github.com/TobyWang1996/animon",
-   "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
-   "stars": 283,
-   "forks": 0,
-   "language": "Python",
-   "topics": [
-    "agent",
-    "ai-companion",
-    "llm",
-    "memory",
-    "python"
-   ],
-   "created_at": "2026-11-14T08:15:57Z",
-   "pushed_at": "2026-12-02T07:31:51Z",
-   "license": "Apache-2.0",
-   "archived": false
-  },
-  {
    "full_name": "onuncapca1973/patchmind-free-api-for-blender",
    "html_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-   "stars": 280,
+   "stars": 291,
    "forks": 2,
    "language": "",
    "topics": [
@@ -1833,6 +1815,25 @@
    "created_at": "2026-12-07T11:16:52Z",
    "pushed_at": "2026-12-07T11:17:42Z",
    "license": "GPL-3.0",
+   "archived": false
+  },
+  {
+   "full_name": "TobyWang1996/animon",
+   "html_url": "https://github.com/TobyWang1996/animon",
+   "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
+   "stars": 283,
+   "forks": 0,
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai-companion",
+    "llm",
+    "memory",
+    "python"
+   ],
+   "created_at": "2026-11-14T08:15:57Z",
+   "pushed_at": "2026-12-02T07:31:51Z",
+   "license": "Apache-2.0",
    "archived": false
   },
   {
@@ -1873,7 +1874,7 @@
    "full_name": "piomin/ai-software-factory",
    "html_url": "https://github.com/piomin/ai-software-factory",
    "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
-   "stars": 275,
+   "stars": 276,
    "forks": 47,
    "language": "Python",
    "topics": [
@@ -1907,8 +1908,42 @@
     "rust"
    ],
    "created_at": "2026-11-16T22:52:44Z",
-   "pushed_at": "2026-12-08T02:01:39Z",
+   "pushed_at": "2026-12-08T02:21:41Z",
    "license": "Apache-2.0",
+   "archived": false
+  },
+  {
+   "full_name": "sao-coding/locus",
+   "html_url": "https://github.com/sao-coding/locus",
+   "description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
+   "stars": 262,
+   "forks": 8,
+   "language": "Rust",
+   "topics": [
+    "ai",
+    "database",
+    "database-client",
+    "database-management",
+    "gpui",
+    "mariadb",
+    "mcp",
+    "mcp-client",
+    "mysql",
+    "oracle",
+    "postgresql",
+    "redis",
+    "rust",
+    "sql",
+    "sql-client",
+    "sql-server",
+    "sqlite",
+    "windows",
+    "windows-10",
+    "windows-11"
+   ],
+   "created_at": "2026-11-17T03:22:55Z",
+   "pushed_at": "2026-12-07T14:29:12Z",
+   "license": "AGPL-3.0",
    "archived": false
   },
   {
@@ -1941,40 +1976,6 @@
    "created_at": "2026-11-17T11:03:38Z",
    "pushed_at": "2026-12-03T09:46:13Z",
    "license": "Apache-2.0",
-   "archived": false
-  },
-  {
-   "full_name": "sao-coding/locus",
-   "html_url": "https://github.com/sao-coding/locus",
-   "description": "A fast, smooth database client for Windows. Built with Rust and GPUI.",
-   "stars": 261,
-   "forks": 8,
-   "language": "Rust",
-   "topics": [
-    "ai",
-    "database",
-    "database-client",
-    "database-management",
-    "gpui",
-    "mariadb",
-    "mcp",
-    "mcp-client",
-    "mysql",
-    "oracle",
-    "postgresql",
-    "redis",
-    "rust",
-    "sql",
-    "sql-client",
-    "sql-server",
-    "sqlite",
-    "windows",
-    "windows-10",
-    "windows-11"
-   ],
-   "created_at": "2026-11-17T03:22:55Z",
-   "pushed_at": "2026-12-07T14:29:12Z",
-   "license": "AGPL-3.0",
    "archived": false
   },
   {
@@ -2164,37 +2165,6 @@
    "archived": false
   },
   {
-   "full_name": "WireProvostPucker/Gemini-Config-Checker-",
-   "html_url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
-   "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-   "stars": 252,
-   "forks": 0,
-   "language": "Makefile",
-   "topics": [
-    "ai",
-    "ai-search",
-    "aichecker",
-    "chatgpt",
-    "cli",
-    "config-checker",
-    "gemeni",
-    "gemeni-checker",
-    "generative-ai",
-    "lim-seo",
-    "llm",
-    "mcp-server",
-    "nextjs",
-    "open-code",
-    "seo-checker",
-    "seo-tool",
-    "typescript"
-   ],
-   "created_at": "2026-11-15T16:48:15Z",
-   "pushed_at": "2026-11-15T16:49:25Z",
-   "license": "Apache-2.0",
-   "archived": false
-  },
-  {
    "full_name": "TurtleReside/Gemini-Config-Checker-",
    "html_url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
@@ -2222,6 +2192,37 @@
    ],
    "created_at": "2026-11-15T16:46:04Z",
    "pushed_at": "2026-11-15T16:47:00Z",
+   "license": "Apache-2.0",
+   "archived": false
+  },
+  {
+   "full_name": "WireProvostPucker/Gemini-Config-Checker-",
+   "html_url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+   "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
+   "stars": 252,
+   "forks": 0,
+   "language": "Makefile",
+   "topics": [
+    "ai",
+    "ai-search",
+    "aichecker",
+    "chatgpt",
+    "cli",
+    "config-checker",
+    "gemeni",
+    "gemeni-checker",
+    "generative-ai",
+    "lim-seo",
+    "llm",
+    "mcp-server",
+    "nextjs",
+    "open-code",
+    "seo-checker",
+    "seo-tool",
+    "typescript"
+   ],
+   "created_at": "2026-11-15T16:48:15Z",
+   "pushed_at": "2026-11-15T16:49:25Z",
    "license": "Apache-2.0",
    "archived": false
   },
@@ -2288,37 +2289,6 @@
    "archived": false
   },
   {
-   "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
-   "html_url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
-   "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-   "stars": 252,
-   "forks": 0,
-   "language": "Makefile",
-   "topics": [
-    "ai",
-    "ai-search",
-    "aichecker",
-    "chatgpt",
-    "cli",
-    "config-checker",
-    "gemeni",
-    "gemeni-checker",
-    "generative-ai",
-    "lim-seo",
-    "llm",
-    "mcp-server",
-    "nextjs",
-    "open-code",
-    "seo-checker",
-    "seo-tool",
-    "typescript"
-   ],
-   "created_at": "2026-11-15T16:47:11Z",
-   "pushed_at": "2026-11-15T16:48:07Z",
-   "license": "Apache-2.0",
-   "archived": false
-  },
-  {
    "full_name": "TrooperFilter/Gemini-Config-Checker-",
    "html_url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
@@ -2346,6 +2316,37 @@
    ],
    "created_at": "2026-11-15T16:46:04Z",
    "pushed_at": "2026-11-15T16:47:04Z",
+   "license": "Apache-2.0",
+   "archived": false
+  },
+  {
+   "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
+   "html_url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
+   "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
+   "stars": 252,
+   "forks": 0,
+   "language": "Makefile",
+   "topics": [
+    "ai",
+    "ai-search",
+    "aichecker",
+    "chatgpt",
+    "cli",
+    "config-checker",
+    "gemeni",
+    "gemeni-checker",
+    "generative-ai",
+    "lim-seo",
+    "llm",
+    "mcp-server",
+    "nextjs",
+    "open-code",
+    "seo-checker",
+    "seo-tool",
+    "typescript"
+   ],
+   "created_at": "2026-11-15T16:47:11Z",
+   "pushed_at": "2026-11-15T16:48:07Z",
    "license": "Apache-2.0",
    "archived": false
   },
@@ -2567,10 +2568,41 @@
    "archived": false
   },
   {
+   "full_name": "WharfBoulderColander/Gemini-Config-Checker-",
+   "html_url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
+   "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
+   "stars": 252,
+   "forks": 0,
+   "language": "Makefile",
+   "topics": [
+    "ai",
+    "ai-search",
+    "aichecker",
+    "chatgpt",
+    "cli",
+    "config-checker",
+    "gemeni",
+    "gemeni-checker",
+    "generative-ai",
+    "lim-seo",
+    "llm",
+    "mcp-server",
+    "nextjs",
+    "open-code",
+    "seo-checker",
+    "seo-tool",
+    "typescript"
+   ],
+   "created_at": "2026-11-15T16:47:12Z",
+   "pushed_at": "2026-11-15T16:48:06Z",
+   "license": "Apache-2.0",
+   "archived": false
+  },
+  {
    "full_name": "earayu/Mingle",
    "html_url": "https://github.com/earayu/Mingle",
    "description": "Bring your agent companion into the chat apps you already use. Runs on your machine, no server.",
-   "stars": 223,
+   "stars": 224,
    "forks": 21,
    "language": "TypeScript",
    "topics": [
