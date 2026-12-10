@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-10",
+ "queries": [
+  "created:>2026-11-10 stars:>2000",
+  "created:>2026-11-10 stars:>600",
+  "created:>2026-11-10 stars:>150 language:zh",
+  "topic:ai created:>2026-11-10 stars:>40",
+  "topic:agent created:>2026-11-10 stars:>40",
+  "topic:llm created:>2026-11-10 stars:>40",
+  "topic:game created:>2026-11-10 stars:>30",
+  "topic:cli created:>2026-11-10 stars:>30"
+ ],
+ "scanned": 146,
+ "kept": 104,
+ "fresh": 3,
+ "total": 3,
+ "deduped": 101,
+ "items": [
+  {
+   "full_name": "RitOnchain/awesome-claude-trading",
+   "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "description": "Curated list of awesome Claude trading resources.",
+   "stars": 4055,
+   "forks": 593,
+   "language": "Python",
+   "topics": [
+    "algorithmic-trading",
+    "claude"
+   ],
+   "created_at": "2026-12-08T10:52:45Z",
+   "pushed_at": "2026-12-09T10:21:23Z",
+   "license": "NOASSERTION",
+   "archived": false
+  },
+  {
+   "full_name": "Lemxy/WinRust",
+   "html_url": "https://github.com/Lemxy/WinRust",
+   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+   "stars": 3815,
+   "forks": 232,
+   "language": "Rust",
+   "topics": [],
+   "created_at": "2026-11-17T14:27:06Z",
+   "pushed_at": "2026-12-08T09:49:03Z",
+   "license": "Apache-2.0",
+   "archived": false
+  },
+  {
+   "full_name": "AmphionTeam/AmphionLive",
+   "html_url": "https://github.com/AmphionTeam/AmphionLive",
+   "description": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness.",
+   "stars": 179,
+   "forks": 7,
+   "language": "TypeScript",
+   "topics": [
+    "agent",
+    "full-duplex",
+    "harness",
+    "speech",
+    "voice-agent"
+   ],
+   "created_at": "2026-11-12T12:28:13Z",
+   "pushed_at": "2026-12-10T10:45:44Z",
+   "license": "Apache-2.0",
+   "archived": false
+  }
+ ]
+}
