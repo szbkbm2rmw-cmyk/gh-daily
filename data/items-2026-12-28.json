@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-28",
+ "queries": [
+  "created:>2026-11-28 stars:>2000",
+  "created:>2026-11-28 stars:>600",
+  "created:>2026-11-28 stars:>150 language:zh",
+  "topic:ai created:>2026-11-28 stars:>40",
+  "topic:agent created:>2026-11-28 stars:>40",
+  "topic:llm created:>2026-11-28 stars:>40",
+  "topic:game created:>2026-11-28 stars:>30",
+  "topic:cli created:>2026-11-28 stars:>30"
+ ],
+ "scanned": 150,
+ "kept": 139,
+ "fresh": 4,
+ "total": 4,
+ "deduped": 135,
+ "items": [
+  {
+   "full_name": "anomalyco/bloodshot",
+   "html_url": "https://github.com/anomalyco/bloodshot",
+   "description": "A code-first film studio written in Blood",
+   "stars": 4682,
+   "forks": 239,
+   "language": "C",
+   "topics": [],
+   "created_at": "2026-12-25T22:13:37Z",
+   "pushed_at": "2026-12-28T02:33:43Z",
+   "license": "MIT",
+   "archived": false
+  },
+  {
+   "full_name": "PycKamil/skyfall",
+   "html_url": "https://github.com/PycKamil/skyfall",
+   "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+   "stars": 3165,
+   "forks": 251,
+   "language": "Swift",
+   "topics": [
+    "ai",
+    "apple-silicon",
+    "computer-use",
+    "desktop-automation",
+    "litert-lm",
+    "neural",
+    "neuralengine",
+    "skydive-alternative",
+    "swift",
+    "voice-control"
+   ],
+   "created_at": "2026-12-19T22:45:06Z",
+   "pushed_at": "2026-12-27T23:24:29Z",
+   "license": "MIT",
+   "archived": false
+  },
+  {
+   "full_name": "Joker-x-dev/DeftHand",
+   "html_url": "https://github.com/Joker-x-dev/DeftHand",
+   "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+   "stars": 586,
+   "forks": 47,
+   "language": "Kotlin",
+   "topics": [
+    "ai-agent",
+    "android",
+    "automation",
+    "jetpack-compose",
+    "kotlin",
+    "llm",
+    "local-llm",
+    "macro",
+    "phone-agent",
+    "rule-engine"
+   ],
+   "created_at": "2026-12-12T03:41:07Z",
+   "pushed_at": "2026-12-26T18:22:28Z",
+   "license": "GPL-3.0",
+   "archived": false
+  },
+  {
+   "full_name": "zeeekh35k/voice-cloning",
+   "html_url": "https://github.com/zeeekh35k/voice-cloning",
+   "description": "Open-source AI voice studio: clone, dictate, create",
+   "stars": 278,
+   "forks": 6,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "cli",
+    "data-brokers-optout",
+    "open-source",
+    "python"
+   ],
+   "created_at": "2026-12-15T06:09:59Z",
+   "pushed_at": "2026-12-28T00:17:33Z",
+   "license": "NOASSERTION",
+   "archived": false
+  }
+ ]
+}
